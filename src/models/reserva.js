@@ -33,4 +33,4 @@ const reserva = sequelize.define("Reserva",{
     }  
 })
 
-module.exports = Reserva
+module.exports = reserva;

@@ -1,12 +1,17 @@
 const express = require('express');
+
 const router = express.Router();
+
 const controller = require('../controller/reservaController');
 
-router.get("/reserva",controller.listarLab)
-router.post("/reserva",constroller.reservarLab)
-router.get("/reserva",controller.buscarReserva)
-router.delete("/reserva",controller.apagarReserva)
-router.put("reserva",controller.atualizarReserva)
+router.get("/reserva", controller.listar);
 
-module.exports = router
+router.post("/reserva", controller.reservar);
 
+router.get("/reserva/:id", controller.buscar);
+
+router.delete("/reserva/:id", controller.deletar);
+
+router.put("/reserva/:id", controller.atualizarReserva);
+
+module.exports = router;

@@ -1,6 +1,6 @@
 const express = require('express');
-const routes = requiere('./scr/Routes/routes');
-const sequelize = require('./scr/config/database');
+const routes = require('../src/Routes/routes');
+const sequelize = require('../src/config/database');
 
 const app = express()
 

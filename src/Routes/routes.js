@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const controller = require('../controllers/reservaController');
+const controller = require('../controller/reservaController');
 
 router.get("/reserva",controller.listarLab)
 router.post("/reserva",constroller.reservarLab)
